@@ -38,7 +38,7 @@ Source: [New York City Airbnb Open Data (Kaggle)](https://www.kaggle.com/dataset
 **Analyses:**
 
 1. Average price by neighbourhood group (bar chart)
-2. Most preferred room types (pie chart)
+2. Most common room types (pie chart)
 3. Top 10 neighbourhoods by number of listings (bar chart)
 4. Price variation by neighbourhood group (box plot)
 5. Correlation between numerical variables (heatmap)
