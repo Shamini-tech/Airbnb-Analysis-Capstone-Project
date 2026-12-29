@@ -69,3 +69,7 @@ To run locally instead, install the libraries with `pip install -r requirements.
 ## Tools Used
 
 Python, pandas, NumPy, matplotlib, seaborn, SQLite (`sqlite3`), pandasql, Google Colab
+
+## 👤 Author
+
+Shamini S
